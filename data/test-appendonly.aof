@@ -1,0 +1,4 @@
+{"type":"PUT","key":"A","value":"\"valueA\"","expireAt":-1}
+{"type":"PUT","key":"C","value":"\"valueC\"","expireAt":-1}
+{"type":"PUT","key":"D","value":"\"valueD\"","expireAt":-1}
+{"type":"PUT","key":"hotKey","value":"\"hotValue\"","expireAt":1774502045757}

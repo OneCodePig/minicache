@@ -1,0 +1,4 @@
+{"type":"PUT","key":"k1","value":"\"v1\"","expireAt":-1}
+{"type":"PUT","key":"k2","value":"\"v2\"","expireAt":-1}
+{"type":"PUT","key":"name","value":"\"binh\"","expireAt":-1}
+{"type":"PUT","key":"job","value":"\"developer\"","expireAt":-1}
